@@ -1,4 +1,5 @@
-These instructions show you how to install a [Release](https://github.com/Ich73/DQMTA-J2T-FanTranslation/releases/latest) on Citra.
+> [!IMPORTANT]
+> These instructions show you how to install a [Release](https://github.com/Ich73/DQMTA-J2T-FanTranslation/releases/latest) on Citra.
 
 ## Prerequisites
 You need:
@@ -10,7 +11,8 @@ You need:
   * [Game Patcher](https://github.com/Ich73/GamePatcher/releases/latest)
 
 ## Setup 
-_Note:_ The setup is only required to do a single time. Once this is done you can skip to [Patching](#patching) for updating the game.  
+> [!NOTE]
+> The setup is only required to do a single time. Once this is done you can skip to [Patching](#patching) for updating the game.  
 
 ### Dumping
 First you need to obtain a `.cia` file of the app from your 3DS: [Dumping the App](https://github.com/Ich73/DQMTA-J2T-FanTranslation/wiki/Dumping#app-cia).
